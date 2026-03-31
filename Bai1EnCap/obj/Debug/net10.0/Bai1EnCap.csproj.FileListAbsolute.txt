@@ -1,0 +1,15 @@
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/bin/Debug/net10.0/Bai1EnCap
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/bin/Debug/net10.0/Bai1EnCap.deps.json
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/bin/Debug/net10.0/Bai1EnCap.runtimeconfig.json
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/bin/Debug/net10.0/Bai1EnCap.dll
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/bin/Debug/net10.0/Bai1EnCap.pdb
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/obj/Debug/net10.0/Bai1EnCap.GeneratedMSBuildEditorConfig.editorconfig
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/obj/Debug/net10.0/Bai1EnCap.AssemblyInfoInputs.cache
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/obj/Debug/net10.0/Bai1EnCap.AssemblyInfo.cs
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/obj/Debug/net10.0/Bai1EnCap.csproj.CoreCompileInputs.cache
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/obj/Debug/net10.0/Bai1EnCap.sourcelink.json
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/obj/Debug/net10.0/Bai1EnCap.dll
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/obj/Debug/net10.0/refint/Bai1EnCap.dll
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/obj/Debug/net10.0/Bai1EnCap.pdb
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/obj/Debug/net10.0/Bai1EnCap.genruntimeconfig.cache
+/Users/huongdoan/Documents/HocC#/Bai1EnCap/obj/Debug/net10.0/ref/Bai1EnCap.dll
