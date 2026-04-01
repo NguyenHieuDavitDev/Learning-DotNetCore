@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Bai1EnCap")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5baf998402606e2d1c6b4e389ab149883de0d1b3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b457de05937672517477978a910152746a9b509")]
 [assembly: System.Reflection.AssemblyProductAttribute("Bai1EnCap")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Bai1EnCap")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
